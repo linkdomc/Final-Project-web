@@ -33,7 +33,7 @@
                 <p>Phone: <span id="randomPhone">Loading phone...</span></p>
             </div>
 
-            <form class="contact-form" action="#" method="post">
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Form submitted!');">
                 <div class="form-row">
                     <label for="firstName">First Name</label>
                     <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
