@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Settings</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <ul class="nav-left">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Products.html">Products</a></li>
+                <li><a href="Settings.html" id="current" title="Settings">⚙️</a></li>
+            </ul>
+            <a href="#" class="nav-logo">
+                <img src="media/logo.jpg" alt="ZaliKart Logo">
+            </a>
+            <ul class="nav-right">
+                <li><button id="themeToggle" class="nav-theme-toggle" title="Toggle Theme">🌙</button></li>
+                <li><a href="Contactus.html">Contact Us</a></li>
+                <li><a href="Retailers.html">Retailers</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="settings-page">
+            <div class="settings-card">
+                <h1>Site Settings</h1>
+                <p>Customize your ZaliKart experience. Use the theme controls below to switch between light and dark mode.</p>
+            </div>
+            <div class="settings-card settings-form">
+                <h2>Theme</h2>
+                <div class="setting-option">
+                    <label>
+                        <input type="radio" name="siteTheme" value="light">
+                        Light Mode
+                    </label>
+                </div>
+                <div class="setting-option">
+                    <label>
+                        <input type="radio" name="siteTheme" value="dark">
+                        Dark Mode
+                    </label>
+                </div>
+                <p class="settings-description">Your theme choice is saved and will be applied automatically the next time you visit.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <h3>ZaliKart</h3>
+                <p>Find anime shirts, accessories, and fan merch all in one place.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Products.html">Products</a></li>
+                    <li><a href="Retailers.html">Retailers</a></li>
+                    <li><a href="Contactus.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p><a href="mailto:zali0951@student.gwinnetttech.edu">zali0951@student.gwinnetttech.edu</a></p>
+                <p>Phone: (555) 123-4567</p>
+            </div>
+        </div>
+        <p class="footer-copy">&copy; 2026 ZaliKart. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/theme.js"></script>
+</body>
+</html>
